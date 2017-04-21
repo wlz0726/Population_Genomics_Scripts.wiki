@@ -17,15 +17,16 @@ indivname:    input.pedind
 evecoutname:  PCAout.evec
 evaloutname:  PCAout.eigenvalues
 
-# optional parameters
+# PC number
 numoutevec:          4
+
+# outlier
 numoutlieriter:      0
 altnormstyle:        NO
 numoutlierevec:      10
 outliersigmathresh:  6
-qtmode:              0
 
-# Multi-threading parameters
+# Multi-threading
 numthreads:          10
 
 # output EIGENSTRAT files
