@@ -1,7 +1,6 @@
 # ADMIXTURE
-need prune with plink `--indep-pairwise 50 5 0.5`
+need prune with plink `--indep-pairwise 50 5 0.5` like this  
 ```
-plink --file input --indep-pairwise 50 5 0.5 --out out1
-plink --file input --extract out1.prune.in --recode --out out2 
-# --transpose
+plink --file input --indep-pairwise 50 5 0.5 --out tmp
+plink --file input --extract tmp.prune.in --recode --out output 
 ```
