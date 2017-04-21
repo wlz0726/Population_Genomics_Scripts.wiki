@@ -1,6 +1,8 @@
 # PCA
 Short for Principal Component Analysis , calculate with `smartpca` in [EIGENSOFT](https://github.com/DReichLab/EIG).  
 
+<br />
+
 ## 01.Run.PCA
 Run like this: `smartpca -p smartpca.par >smartpca.par.log`.   
 
