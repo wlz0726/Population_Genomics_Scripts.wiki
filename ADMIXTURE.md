@@ -1,6 +1,3 @@
-
-<br />
-
 # ADMIXTURE
 need prune with plink `--indep-pairwise 50 5 0.5`
 ```
