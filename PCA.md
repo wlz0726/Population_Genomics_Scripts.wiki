@@ -1,4 +1,3 @@
-# PCA
 Short for Principal Component Analysis , calculate with `smartpca` in [EIGENSOFT](https://github.com/DReichLab/EIG).  
 
 <br />
