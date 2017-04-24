@@ -2,7 +2,7 @@ Welcome to the Population_Genomics_Scripts wiki!
 
 # Phylogenetic tree  
 ## nj-tree  
-## treemix  
+## [Treemix](https://github.com/wlz0726/Population_Genomics_Scripts/wiki/Treemix)
 
 <br />
 
