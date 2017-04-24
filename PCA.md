@@ -38,9 +38,17 @@ indivoutname:      input.EIGENSTRAT.ind
 
 <br />
 
-## 02.plot
+## 02. Tracy-Widom (TW) statistics 
+```
+twstats -t EIG4.2/POPGEN/twtable -i PCAout.eigenvalues -o PCAout.eigenvalues.TWstatistics
+```
+
+<br />
+
+## 03.plot
 ```
 # plot PC1 and PC2
 ploteig -i PCAout.evec -c 1:2 -p poplist -o PCAout.plot.xtxt -x
 ```
 [More](https://github.com/DReichLab/EIG/blob/master/POPGEN/README) of `ploteig`.
+
