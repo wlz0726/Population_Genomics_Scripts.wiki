@@ -2,15 +2,15 @@
 
 ## 01. build the ML tree
 ```
-treemix -i treemix.input.gz -k 1 -o 02.ML.tree -root AF-YRI,AF-LWK,AF-GWD,AF-MSL,AF-ESN,AF-ASW,AF-ACB
+treemix -i treemix.input.gz -k 1 -o 02.ML.tree -root AF-YRI,AF-LWK
 ```
 
 ## 02. build the ML graph with migration
 ```
-treemix -i treemix.input.gz -k 1 -m 1 -root AF-YRI,AF-LWK,AF-GWD,AF-MSL,AF-ESN,AF-ASW,AF-ACB -o 03.treemix.1
-treemix -i treemix.input.gz -k 1 -m 2 -root AF-YRI,AF-LWK,AF-GWD,AF-MSL,AF-ESN,AF-ASW,AF-ACB -o 03.treemix.2
+treemix -i treemix.input.gz -k 1 -m 1 -root AF-YRI,AF-LWK -o 03.treemix.1
+treemix -i treemix.input.gz -k 1 -m 2 -root AF-YRI,AF-LWK -o 03.treemix.2
 ...
-treemix -i treemix.input.gz -k 1 -m 10 -root AF-YRI,AF-LWK,AF-GWD,AF-MSL,AF-ESN,AF-ASW,AF-ACB -o 03.treemix.10
+treemix -i treemix.input.gz -k 1 -m 10 -root AF-YRI,AF-LWK -o 03.treemix.10
 ```
 
 ## 03. plot
