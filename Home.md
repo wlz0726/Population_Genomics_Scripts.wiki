@@ -1,12 +1,12 @@
 Welcome to the Population_Genomics_Scripts wiki!
 
-# Phylogenetic tree  
+## Phylogenetic tree  
 ### nj-tree  
 ### [Treemix](https://github.com/wlz0726/Population_Genomics_Scripts/wiki/Treemix)
 
 <br />
 
-# Population strcture  
+## Population strcture  
 ### [PCA](https://github.com/wlz0726/Population_Genomics_Scripts/wiki/PCA)  
 ### [ADMXTURE](https://github.com/wlz0726/Population_Genomics_Scripts/wiki/ADMIXTURE)  
   
